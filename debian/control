@@ -5,6 +5,7 @@ Maintainer: Alexander Smirnov <asmirnov@ilbers.de>
 Build-Depends: debhelper-compat (= 12), docbook-to-man
 Standards-Version: 3.9.5
 Homepage: https://github.com/ilbers/libhello
+Rules-Requires-Root: no
 
 Package: libhello
 Architecture: any
